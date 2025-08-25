@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: laravel-app
+    env: php
+    plan: free
+    buildCommand: "chmod +x start.sh"
+    startCommand: "./start.sh"
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_KEY
+        generateValue: true
+      - key: DB_CONNECTION
+        value: mysql
+      - key: DB_HOST
+        fromDatabase:
+          name: laravel
+          property: host
+      - key: DB_PORT
+        value: 3306
+      - key: DB_DATABASE
+        fromDatabase:
+          name: laravel
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: laravel
+          property: root
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: laravel
+          property: password

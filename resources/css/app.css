@@ -1,0 +1,35 @@
+/* Style général de la barre de navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b; /* bleu-gris foncé */
+    padding: 15px 30px;
+    font-family: Arial, sans-serif;
+}
+
+/* Style du nom de la boutique */
+.brand {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.nav-items {
+    list-style: none;
+    display: flex;
+    gap: 30px; 
+    margin: 0;
+    padding: 0;
+}
+
+.nav-items li {
+    color: #f1f5f9; 
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-items li:hover {
+    color: #38bdf8;
+}
